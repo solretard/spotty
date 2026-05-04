@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+  /* This creates the 3D "room" */
+  perspective: 1000px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.slanted-image.left {
+  /* Positive degrees slant the right edge away from you */
+  transform: rotateY(25deg) scale(0.9);
+}
+
+.slanted-image.right {
+  /* Negative degrees slant the left edge away from you */
+  transform: rotateY(-25deg) scale(0.9);
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+  <img src="bxn.png" class="slanted-image left" />
+  <div class="center-card">Product Manager...</div>
+  <img src="download.png" class="slanted-image right" />
+</div>
+</body>
+</html>
